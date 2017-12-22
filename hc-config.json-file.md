@@ -22,11 +22,15 @@
 ```
 
 ## adminMenu  
+
 **route** - route name of meniu element _(admin.user.index) _  
 **parent** - parent menu item route name _(admin.index)_   
 **translation** - menu element translation  
-**icon** - font awesome icon  
+**icon** - one of font awesome icons   
+**iconPath** - custom icon url (optional) (it will override default icon)   
+**iconParams** - optional (you can set custom css style or class to given icon)   
 **aclPermission** - registered acl permission  
+**priority** - admin menu elements are ordered by priority  
 
 ```
        "adminMenu": [
@@ -35,14 +39,20 @@
             "parent": "admin.index",
             "translation": "HCCore::user.page_title",
             "icon": "fa-user",
-            "aclPermission": "interactivesolutions_honeycomb_user_list"
+            "iconParams": {
+                   "style": "color:red;",
+                   "class": "testine"
+             },
+            "aclPermission": "interactivesolutions_honeycomb_user_list",
+            "priority": 1
         },
         {
             "route": "admin.acl.role.index",
             "parent": "admin.user.index",
             "translation": "HCCore::acl_roles.page_title",
             "icon": "fa-user-md",
-            "aclPermission": "interactivesolutions_honeycomb_acl_role_list"
+            "aclPermission": "interactivesolutions_honeycomb_acl_role_list",
+            "priority": 2
         }
     ],    
 ```
@@ -54,7 +64,7 @@ must set namespace of package main seeder file
 ```
    
 ## routes 
-register route files
+register your package route files
 
 ```
 "routes": [
