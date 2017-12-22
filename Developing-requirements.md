@@ -1,0 +1,6 @@
+- Funkcijų/Metodų paduodamų parametrų deklaravimas (string, array, bool)
+- Funckijų/Metodų response tipai (string, array ir t.t.)
+- Modeliai, controlleriai, servisai, repozitorijos turi būti vienaskaita HCUser, o ne HCUsers
+- Visos kabutės turi būti ne " o ' ir visur naudojamos tik viengubos kabutės, nebent yra konkretus privalumas naudoti dvigubas kabutes "
+- Naudojamas psr2 standartas, class loadinimui psr4
+- Route nebenaudoti kaip 'as', o naudoti kaip funckija->name
